@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8"> <!-- Đảm bảo tài liệu sử dụng mã hóa ký tự UTF-8 cho các ký tự đặc biệt như tiếng Việt -->
+    <title>Courses</title> <!-- Tiêu đề của trang web sẽ hiển thị trên thanh tab của trình duyệt -->
+    
+    <style>
+        /* CSS Styles cho trang */
+        
+        body {
+            font-family: Arial, sans-serif; /* Chọn phông chữ Arial hoặc sans-serif nếu không có Arial */
+            margin: 0; /* Loại bỏ khoảng cách mặc định xung quanh body */
+            padding: 20px; /* Thêm khoảng đệm bên trong body để nội dung không chạm viền */
+            background: #fafafa; /* Màu nền của trang là xám nhạt */
+        }
+
+        h1 {
+            text-align: center; /* Căn giữa tiêu đề */
+            color: #2b3d8f; /* Màu chữ tiêu đề là xanh dương đậm */
+        }
+
+        .course-list {
+            display: grid; /* Dùng layout lưới (grid) cho danh sách khóa học */
+            grid-template-columns: repeat(3, 1fr); /* Chia thành 3 cột đều nhau */
+            gap: 20px; /* Khoảng cách giữa các khóa học */
+            margin-top: 30px; /* Khoảng cách từ trên cùng */
+        }
+
+        .course-item {
+            background: white; /* Màu nền của mỗi mục khóa học là trắng */
+            padding: 15px; /* Thêm khoảng đệm bên trong mục khóa học */
+            border-radius: 10px; /* Bo tròn các góc của mỗi mục khóa học */
+            box-shadow: 0 3px 8px rgba(0,0,0,0.15); /* Hiệu ứng bóng mờ nhẹ xung quanh */
+            text-align: center; /* Căn giữa nội dung trong mục khóa học */
+        }
+
+        .course-item img {
+            width: 100%; /* Hình ảnh chiếm 100% chiều rộng của khối */
+            height: 200px; /* Chiều cao cố định cho hình ảnh */
+            object-fit: cover; /* Đảm bảo hình ảnh phủ đầy không gian mà không bị biến dạng */
+            border-radius: 10px; /* Bo tròn các góc của hình ảnh */
+        }
+
+        .course-item h3 {
+            margin: 10px 0 5px; /* Khoảng cách giữa tiêu đề và các phần tử xung quanh */
+            color: #444; /* Màu chữ tiêu đề là xám tối */
+        }
+
+        .course-item p {
+            color: #666; /* Màu chữ cho phần mô tả khóa học là xám nhạt */
+        }
+
+        .course-item a {
+            display: inline-block; /* Nút "Apply Now" sẽ hiển thị như một khối nhưng vẫn cho phép căn chỉnh với các phần tử khác */
+            margin-top: 10px; /* Khoảng cách giữa nút và các phần tử trên */
+            padding: 8px 12px; /* Thêm khoảng đệm xung quanh văn bản nút */
+            background: #2b3d8f; /* Màu nền của nút là xanh dương đậm */
+            color: white; /* Màu chữ của nút là trắng */
+            text-decoration: none; /* Loại bỏ gạch dưới mặc định của liên kết */
+            border-radius: 6px; /* Bo tròn các góc của nút */
+        }
+
+        .course-item a:hover {
+            background: #1a2a6b; /* Màu nền của nút thay đổi khi người dùng hover (di chuột) lên */
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Danh Sách Khóa Học</h1>
+
+    <div class="course-list">
+        <!-- Khóa học đầu tiên -->
+        <div class="course-item">
+            <img src="courses1.jpg" alt="Electrical Engineering"> <!-- Hình ảnh khóa học -->
+            <h3>Electrical Engineering</h3> <!-- Tiêu đề khóa học -->
+            <p>Learn the fundamentals of electrical systems...</p> <!-- Mô tả ngắn về khóa học -->
+            <a href="#">Apply Now</a> <!-- Nút liên kết để đăng ký khóa học -->
+        </div>
+
+        <!-- Khóa học thứ hai -->
+        <div class="course-item">
+            <img src="courses2.jpg" alt="Computer Engineering">
+            <h3>Computer Engineering</h3>
+            <p>Design and develop modern computing systems...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+        <!-- Khóa học thứ ba -->
+        <div class="course-item">
+            <img src="courses3.jpg" alt="Law">
+            <h3>Law</h3>
+            <p>Study the foundations of global legal systems...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+        <!-- Khóa học thứ tư -->
+        <div class="course-item">
+            <img src="courses4.jpg" alt="Mechanical Engineering">
+            <h3>Mechanical Engineering</h3>
+            <p>Explore the world of mechanical systems and design principles...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+        <!-- Khóa học thứ năm -->
+        <div class="course-item">
+            <img src="courses5.jpg" alt="Computer Science">
+            <h3>Computer Science</h3>
+            <p>Master programming, algorithms, and computer systems...</p>
+            <a href="#">Apply Now</a>
+        </div>
+
+        <!-- Khóa học thứ sáu -->
+        <div class="course-item">
+            <img src="courses6.jpg" alt="Civil Engineering">
+            <h3>Civil Engineering</h3>
+            <p>Learn the fundamentals of building structures, bridges, and roads...</p>
+            <a href="#">Apply Now</a>
+        </div>
+    </div>
+
+</body>
+</html>
